@@ -1,3 +1,5 @@
+This page describes how to build the project from its sources.
+
 # Requirements
 
 - MSBuild 2017 (included with Visual Studio 2017) is required to build the solution.
@@ -12,4 +14,12 @@ The solution can also be built using the python build scripts. The paths to the 
 ```
 python3 ./Scripts/main.py metadata
 python3 ./Scripts/main.py compile --configuration Debug
+```
+
+# How to build for release
+
+When building the project for a new release, ensure your workspace has no local changes, then invoke the release command:
+
+```
+python3 ./Scripts/main.py release
 ```
