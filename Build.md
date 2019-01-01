@@ -16,10 +16,23 @@ python3 ./Scripts/main.py metadata
 python3 ./Scripts/main.py compile --configuration Debug
 ```
 
+The built executables can then be found in the `.build` directory, at the workspace root.
+
+```
+.build/WindowsClient/bin/Debug/Overmind.ImageManager.WindowsClient.exe
+.build/WallpaperService/bin/Debug/Overmind.ImageManager.WallpaperService.exe
+```
+
 # How to build for release
 
 When building the project for a new release, ensure your workspace has no local changes, then invoke the release command:
 
 ```
 python3 ./Scripts/main.py release
+```
+
+The release can then be found as a zip archive in the `.artifacts` directory, at the workspace root.
+
+```
+.artifacts/packages/Overmind.ImageManager_$version-$revision_PackageFinal.zip
 ```
