@@ -41,7 +41,7 @@ The following dependencies were changed:
 - HtmlAgilityPack (new => 1.11.21, 5c66ff9e22)
 
 
-# [Release 2.0](https://github.com/BenjaminHamon/Overmind.ImageManager/releases/tag/release_2.0)
+# [Release 2.0](https://github.com/BenjaminHamon/Overmind.ImageManager/releases/tag/release%2F2.0)
 
 _Revision 141d4b953cd11075e6e3ab5f260e74c7bb59f05f (9 November 2019)_
 
@@ -70,7 +70,7 @@ The following dependencies were changed:
 - NLog (4.5.11 => 4.6.6, fde2047e73)
 
 
-# [Release 1.0](https://github.com/BenjaminHamon/Overmind.ImageManager/releases/tag/release_1.0)
+# [Release 1.0](https://github.com/BenjaminHamon/Overmind.ImageManager/releases/tag/release%2F1.0)
 
 _Revision 5ba656b8b639b4eceeaf8b6f06a283077f8bb540 (1 January 2019)_
 
